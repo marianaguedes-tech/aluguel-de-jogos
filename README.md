@@ -16,6 +16,8 @@ O **AluGames** é uma aplicação web desenvolvida para simular o aluguel e a de
 ## 🛠️ Tecnologias utilizadas
 
 - JavaScript
+- HTML5 (estrutura fornecida)
+- CSS3 (estilização fornecida
 
 ## 💻 Conceitos praticados
 
